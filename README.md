@@ -8,6 +8,8 @@ Dieses Skript ersetzt den manuellen und fehleranfälligen Kopierprozess von Proj
 
 Das Skript fragt ein Datum ab, kopiert den Vorlage-Ordner, benennt ihn um in einen einheitlich benannten Zielordner (`JJJJ_MM_TT (Veranstaltungsname[ - Virtual Soundcheck])`) und benennt die darin enthaltene Cubase-Session passend um, bevor es diese direkt öffnet.
 
+**Anleitungen fürs Team (Notion, mit Bildern):** [Tonaufnahme Vorbereitung](https://www.notion.so/3176e9f1534a803bb1d4dd4b0a996d77), [Virtual Soundcheck](https://www.notion.so/46cc3c6c00564b5d9e33489c6e2ddb94)
+
 ---
 
 ## 2. Benutzung
